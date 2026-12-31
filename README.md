@@ -800,7 +800,7 @@ Newest first. Each title links to the original posting, and a role may have clos
 | ↳ | [Intern, IT Support](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Mountain-View-CA/Intern--IT-Support_R24610) | Mountain View, CA | — | Dec&nbsp;18 |
 | **HDI Global Insurance** | [Cyber Underwriting Internship](https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a78859fa2397f4601a2809eeb963768&source=Indeed+Free) | Chicago, IL | — | Dec&nbsp;18 |
 | **EI du Pont de Nemours** | [Intern (Information Security)](https://ars2.equest.com/?response_id=bca178e1ebc96e0a7b6ebcb8f9b481ae) | Jacksonville Florida 32256 | Hybrid | Dec&nbsp;18 |
-| **The Ritedose** | [IT Intern](https://www.linkedin.com/jobs/view/4502171348/) | Columbia, SC +1 more | — | Dec&nbsp;18 |
+| **The Ritedose** | [IT Intern](https://www.linkedin.com/jobs/view/4502171348/) | Columbia, SC | — | Dec&nbsp;18 |
 | **Boll & Branch** | [AI & QA Automation Intern](https://www.linkedin.com/jobs/view/4493438433/) | New York City, NY | Hybrid | Dec&nbsp;18 |
 | **FlatironDragados** | [IT Intern](https://careers-fdcorp.icims.com/jobs/10492/job?iis=Job+Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) | Raleigh, NC | — | Dec&nbsp;18 |
 | **Mayo Clinic** | [Intern - IT Supplier Management - Hybrid](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/398117) | Rochester, MN | Hybrid | Dec&nbsp;18 |
@@ -822,7 +822,6 @@ Newest first. Each title links to the original posting, and a role may have clos
 | **General Dynamics** | [Intern, Technical Support (QA Engineer)](https://www.linkedin.com/jobs/view/4501851512/) | Lincoln, NE | — | Dec&nbsp;17 |
 | **NVIDIA** | [Developer Relations Intern, Physical AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603) | Santa Clara, CA | — | Dec&nbsp;17 |
 | **Adobe** | [2027 Intern - Machine Learning Engineer H/F](https://www.hellowork.com/fr-fr/emplois/86548382.html) | United States | Hybrid | Dec&nbsp;17 |
-| **Jack Henry & Associates** | [Cybersecurity Analyst Intern - Summer 2027](https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944) | United States | Remote | Dec&nbsp;17 |
 | **Texas Instruments** | [Magnetics Systems Engineering Intern](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs/preview/25020908) | Dallas, TX | — | Dec&nbsp;17 |
 | **CNH** | [Software Engineer Intern](https://join.cnh.com/job/Sioux-Falls-Software-Engineer-Intern-SD-57101/5707-en_US/) | Sioux Falls, SD +2 more | — | Dec&nbsp;17 |
 | **Businessolver** | [Software Engineering Internship - Java (Work-from-Home)](https://www.linkedin.com/jobs/view/4502713977/) | United States +1 more | Remote | Dec&nbsp;17 |
@@ -857,7 +856,6 @@ Newest first. Each title links to the original posting, and a role may have clos
 | **RAVE Aerospace** | [Intern - Manufacturing Software Engineering](https://apply.workable.com/j/5829E52EA0) | Brea, CA | — | Dec&nbsp;17 |
 | **Copeland** | [Information Technology Internship Program (Summer 2027)](https://copeland.wd5.myworkdayjobs.com/Copeland_External_Careers_Page/job/Sidney-OH-USA/Information-Technology-Internship-Program--Summer-2027-_JR118636?source=LinkedIn) | Sidney, OH | — | Dec&nbsp;17 |
 | **Performance Bankers** | [Software Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=626410&selectedMenuKey=CurrentOpenings) | Sioux Falls, SD | On Site | Dec&nbsp;17 |
-| ↳ | [Information Security Administrator Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=626411&selectedMenuKey=CurrentOpenings) | Sioux Falls, SD | — | Dec&nbsp;17 |
 | **CAPITAL Services** | [Software Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=626410&lang=en_US&source=IN) | Sioux Falls, SD | On Site | Dec&nbsp;17 |
 | **Cobot** | [SWE Intern, Autonomy](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56) | Santa Clara, CA | On Site | Dec&nbsp;17 |
 | ↳ | [SWE Intern, Agentic Robotics - Graduate](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5) | Santa Clara, CA | On Site | Dec&nbsp;17 |
@@ -888,25 +886,17 @@ Newest first. Each title links to the original posting, and a role may have clos
 | **Dallas Mavericks** | [Information Technology Intern](https://www.linkedin.com/jobs/view/4502786267/) | Dallas, TX | On Site | Dec&nbsp;17 |
 | **Henrico County General Government** | [Information Technology - Web Development Intern II (Undergraduate)](https://careers.henrico.gov/careersmarketplace/PositionDetails?jobId=2490source%3DIndeed) | Henrico County, VA | — | Dec&nbsp;17 |
 | **Sun Life** | [Business Operations Software Engineer 2027 Co-op](https://www.linkedin.com/jobs/view/4487084429/) | Wellesley, MA | Hybrid | Dec&nbsp;17 |
-| **Herc Rentals** | [Information Technology Intern - Cyber Security](https://www.linkedin.com/jobs/view/4502206760/) | Bonita Springs, FL | — | Dec&nbsp;17 |
 | **Lila Sciences** | [Co-op, Software, Applied AI Platform Engineer](https://hiredstudents.com/job-board/1469) | San Francisco, CA | — | Dec&nbsp;17 |
 | **Collins Aerospace** | [Systems Engineering Internship](https://www.linkedin.com/jobs/view/4503429345/) | Cedar Rapids, IA | On Site | Dec&nbsp;17 |
 | ↳ | [IMAT Systems Engineering Co-op (Summer/Fall 2027)](https://www.linkedin.com/jobs/view/4503421896/) | Cedar Rapids, IA | On Site | Dec&nbsp;17 |
-| **CAI** | [Cybersecurity Analyst Intern](https://careers.cai.io/us/en/job/CAICAIUSR9152EXTERNALENUS) | United States +1 more | Remote | Dec&nbsp;17 |
-| **nLIGHT** | [Test Automation Engineering Intern](https://www.linkedin.com/jobs/view/4502777724/) | Westborough, MA | — | Dec&nbsp;17 |
-| **Prairie Knights Casino & Resort** | [IT Technician Intern (Part Time/Temporary)](https://www.paycomonline.net/v4/ats/web.php/portal/16778ECAA2789DBD9E6FEF222EFA29A1/jobs/491549) | Fort Yates, ND | — | Dec&nbsp;17 |
-| **First Bank & Trust** | [IT Services Intern](https://bankeasy.wd5.myworkdayjobs.com/bank-easy-job-openings/job/Brookings-SD-East/IT-Services-Intern_R-100853) | Brookings, SD | — | Dec&nbsp;17 |
 | **Mevion Medical Systems** | [Information Technology Intern](https://www.paycomonline.net/v4/ats/web.php/portal/029A66FB67BCBCD0E6A3E245A0FFB1AD/jobs/86581?source=Indeed) | Littleton Common, MA | — | Dec&nbsp;17 |
 | **Arthrex** | [3D Application Developer Intern](https://www.linkedin.com/jobs/view/4503221328/) | Naples, FL | On Site | Dec&nbsp;17 |
 | **QuEra Computing** | [Site Reliability Engineer Co-op](https://hiredstudents.com/job-board/1395) | Boston, MA | — | Dec&nbsp;17 |
-| **SWBC** | [IT Intern - Business Continuity & Disaster Recovery (Spring 2027)](https://www.linkedin.com/jobs/view/4501828939/) | San Antonio, TX | — | Dec&nbsp;17 |
 | **MSG Entertainment** | [Information Security - Summer 2027 Student Associate](https://hiredstudents.com/job-board/1300) | New York City, NY | — | Dec&nbsp;17 |
-| **Voto Consulting** | [Need minimum 06 Years of professional experience after bachelors/graduation completion year. (Internships would not be counted.) - GCP Java Developer](https://www.linkedin.com/jobs/view/4501837049/) | Phoenix, AZ | On Site | Dec&nbsp;17 |
-| **Neptune Medical** | [FPGA & Embedded Vision Engineer Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005) | Burlingame, CA | On Site | Dec&nbsp;17 |
+| **Neptune Medical** | [FPGA & Embedded Vision Engineer Co-op](https://www.linkedin.com/jobs/view/4503258308/) | Burlingame, CA | On Site | Dec&nbsp;17 |
 | **Raytheon** | [IMAT Systems Engineering Co-op (Summer/Fall 2027)](https://careers.rtx.com/global/en/job/RAYTGLOBAL01895078EXTERNALENGLOBAL) | Cedar Rapids, IA | On Site | Dec&nbsp;17 |
 | **CSL** | [ECP Co-Op - Data Engineering](https://csl.wd1.myworkdayjobs.com/csl_external/job/americas-us-pa-king-of-prussia-csl-behring/ecp-co-op---data-engineering_r-294916) | Americus, GA | — | Dec&nbsp;17 |
 | **Zachry Group** | [Cyber Security Specialist I - Intern](https://www.linkedin.com/jobs/view/4503772848/) | Stonington, CT | Hybrid | Dec&nbsp;17 |
-| **Global Partners** | [IT Networking Intern](https://www.linkedin.com/jobs/view/4500350867/) | Auburndale, MA | On Site | Dec&nbsp;17 |
 | **General Dynamics** | [Software Engineering Intern](https://www.linkedin.com/jobs/view/4499633269/) | Dedham, MA | — | Dec&nbsp;16 |
 | ↳ | [Cybersecurity Engineering Intern](https://careers-gdms.icims.com/jobs/88665/cybersecurity-engineering-intern/job?in_iframe=1) | Scottsdale, AZ | Hybrid | Dec&nbsp;16 |
 | ↳ | [Cybersecurity Intern Engineer](https://careers-gdms.icims.com/jobs/91272/cybersecurity-intern-engineer/job?in_iframe=1) | Huntsville, AL | — | Dec&nbsp;16 |
@@ -1047,6 +1037,16 @@ Newest first. Each title links to the original posting, and a role may have clos
 | **Gemaire Distributors** | [Software Engineering Intern](https://recruiting.adp.com/srccsh/public/RTI.home?c=1164651&d=ExternalCareerSiteGemaire&r=5001242559006) | Deerfield Beach, FL | — | Dec&nbsp;12 |
 | **Lockheedmartin** | [Software Engineer (Simulation) - Intern](https://lockheedmartin.eightfold.ai/careers/job/996478289395) | Orlando, FL | — | Dec&nbsp;12 |
 | **Space Kinetic** | [Summer 2027 Software Engineering Development Program (3 Months - Path to Hire)](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008) | El Segundo, CA +1 more | On Site | Dec&nbsp;12 |
+| ↳ | [Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire)](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) | El Segundo, CA | On Site | Dec&nbsp;12 |
+| **Nintendo** | [Intern - Software Engineer, Connectivity (NTD)](https://www.linkedin.com/jobs/view/4485277051/) | Redmond, WA | On Site | Dec&nbsp;12 |
+| **T Mobile Club** | [Summer 2027 FinTech Platforms Software Engineer Internship](https://careers.t-mobile.com/summer-2027-fintech-platforms-software-engineer-internship/job/9BF4B9F66F66BB8E27FD39213CAD49D4?source=Work4) | Frisco, TX | — | Dec&nbsp;12 |
+| ↳ | [Summer 2027 Site Reliability Engineering Intern](https://careers.t-mobile.com/summer-2027-site-reliability-engineering-intern/job/413B271C16ED1A468F78A07282A6E00A?source=Work4) | Atlanta, GA | — | Dec&nbsp;12 |
+| **Dassault Systemes** | [INTERNSHIP: Structures Software Engineer](https://www.3ds.com/careers/jobs/551145?src=JB-12100) | Johnston, RI | On Site | Dec&nbsp;12 |
+| **Dassault Systèmes** | [INTERNSHIP: Structures Software Engineer](https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145) | Johnston, RI | On Site | Dec&nbsp;12 |
+| **Rescale** | [Intern - Software Engineer, Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) | United States | Remote | Dec&nbsp;12 |
+| **GEICO** | [TDP Software and AI Internship](https://www.linkedin.com/jobs/view/4499047515/) | Palo Alto, CA +2 more | Hybrid | Dec&nbsp;12 |
+| **Blue Origin** | [Summer 2027 Software Developer Internship - Undergraduate](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Undergraduate_R71425) | Los Angeles, CA | — | Dec&nbsp;12 |
+| ↳ | [Summer 2027 Software Developer Internship - Graduate](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434) | Los Angeles, CA | — | Dec&nbsp;12 |
 
 <!-- JOBS_END -->
 
